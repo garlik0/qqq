@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    width: 84.2%;
+    height: 50px;
+    gap: 30px;
+    position: fixed;
+    justify-content: center;
+    background-color: rgb(250, 100, 0);
+    padding: 20px;
+}
+
+body {
+    margin: 0px 10% 0% 8%;
+    background-color: black;
+}
+
+main {
+    padding-top: 50px;
+}
+.or{
+    background-color:rgb(250, 100, 0) ;
+    padding: 5px;
+}
+
+.pone {
+    font-size: 20px;
+    font-weight: 200;
+    font-family: sans-serif;
+    color: white;
+}
+.htw {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    color: orange;
+    font-size: 50px;   
+}
+.ht{
+    display: flex;
+    justify-content: center;
+}
+.hone {
+    font-size: 20px;
+    text-decoration: underline;
+}
+
+.htwo {
+    padding-top: 50px;
+    padding-bottom: 50px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    text-align: center;
+    color: white;
+    font-size: 50px;
+   
+}
+.htwoo {
+    
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   
+    color: rgb(250, 100, 0);
+    font-size: 50px;
+}
+.rew{
+    display: flex;
+    flex-direction: column;
+}
+
+.qq {
+    font-size: 20px;
+    gap: 20px;
+    padding-bottom: 50px;
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+    
+}
+a{
+    color: white;
+}
+a:hover{
+    color: rgb(250, 100, 0) ;
+}
+a:focus{
+    background-color:  rgb(250, 100, 0);
+    color: white;
+}
+article{
+    img {
+        height: 35vh;
+    }
+    b{
+        display: flex;
+        flex-direction: column;
+    }
+    display: flex;
+    gap: 30px;
+    padding-top: 80px;
+
+}
+aside{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.hthree{
+    color: rgb(250, 100, 0);
+}
+.bone{
+    color: white;
+    font-size: 20px;
+}
+.btwo{
+    color: plum;
+    font-size: 20px;
+}
+.ptwo{
+    color: white;
+}
+.ww{
+    display: flex;
+    font-size: 20px;
+    
+}
+.pthree{
+    font-size: 15px;
+    color: white;
+}
+.bthree{
+    color: rgb(250, 100, 0);
+
+}
+.ee{
+    padding-top: 30px;
+    /* padding-left: 230px; */
+    display: flex;
+    flex-direction: column;
+}
+@media (max-width: 768px){
+     header {
+    display: flex;
+    
+    font-size: 8px;
+    width: 100%;
+    height: 50px;
+    gap: 30px;
+    position: fixed;
+    justify-content: center;
+    background-color: rgb(250, 100, 0);
+    padding-left: 20px;
+}
+body{
+    margin: 0px 0px 0px 0px;
+}
+.qq{
+    font-size: 15px;
+}
+.wq{
+    width: 100%;
+}
+.qw{
+    width: 120px;
+    height: 200px;
+}
+.ww{
+    display: flex;
+    gap: 10px;
+    font-size: 20px;
+    
+}
+.pone{
+    padding-left: 20px;
+}
+b,p{
+    font-size: 20px;
+}
+.htw,.htwo{
+    font-size: 40px;
+}
+}
